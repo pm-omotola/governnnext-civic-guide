@@ -1,0 +1,16 @@
+project_id = "governext"
+
+[functions.ticket-confirmation]
+verify_jwt = false
+
+[functions.fetch-news]
+verify_jwt = false
+
+[functions.send-contact-message]
+verify_jwt = false
+
+[functions.send-event-reminders]
+verify_jwt = false
+
+[functions.send-attendee-list]
+verify_jwt = false

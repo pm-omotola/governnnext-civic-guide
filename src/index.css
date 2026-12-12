@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    @apply bg-secondary-50 text-secondary-800 antialiased;
+  }
+  .dark body {
+    @apply bg-secondary-900 text-secondary-200;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+  ::selection {
+    @apply bg-primary-200 text-primary-900;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .no-tap {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #334155;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+.dark ::selection {
+  @apply bg-primary-800 text-primary-100;
+}
+
+/* App-wide dark mode: remap the light-theme utility palette used across pages.
+   Components with explicit dark: variants target the same final colours. */
+.dark .bg-white {
+  background-color: rgb(30 41 59);
+}
+.dark .bg-secondary-50 {
+  background-color: rgb(2 6 23);
+}
+.dark .bg-secondary-100 {
+  background-color: rgb(51 65 85);
+}
+.dark .text-secondary-900 {
+  color: rgb(241 245 249);
+}
+.dark .text-secondary-800 {
+  color: rgb(226 232 240);
+}
+.dark .text-secondary-700 {
+  color: rgb(203 213 225);
+}
+.dark .text-secondary-600 {
+  color: rgb(148 163 184);
+}
+.dark .text-secondary-500 {
+  color: rgb(148 163 184);
+}
+.dark .text-secondary-400 {
+  color: rgb(100 116 139);
+}
+.dark .text-primary-800 {
+  color: rgb(167 243 208);
+}
+.dark .text-primary-900 {
+  color: rgb(209 250 229);
+}
+.dark .border-secondary-50,
+.dark .border-secondary-100,
+.dark .border-secondary-200 {
+  border-color: rgb(51 65 85);
+}
+.dark input,
+.dark select,
+.dark textarea {
+  color-scheme: dark;
+}

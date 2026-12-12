@@ -1,0 +1,25 @@
+{
+  "projectId": "73139113",
+  "functions": {
+    "fetch-news": {
+      "hasChanged": false,
+      "hash": "918fb63a70aeb9924e250840c685e00bdb2293c17ebb8e374f2b10f913c416f6"
+    },
+    "send-contact-message": {
+      "hasChanged": false,
+      "hash": "9b605e253a63406e07cb91c1aeed3c4413e67a272a0af1a6489748ec7e2f9758"
+    },
+    "send-event-reminders": {
+      "hasChanged": false,
+      "hash": "560efe5d95a4f687f32d6c0f7cdc5b3f0bc76f240a20bc12eb5a9b61f9118e9c"
+    },
+    "ticket-confirmation": {
+      "hasChanged": false,
+      "hash": "ae2d295e65e207d2a34e19bfd7295d25581167420c79b7a5f088795d127f05cf"
+    },
+    "send-attendee-list": {
+      "hasChanged": false,
+      "hash": "9802e803ccc9044f0dfe4f6925b46351e8f4c47b1bb19a4e11c09e16c220aea5"
+    }
+  }
+}
